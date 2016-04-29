@@ -1,0 +1,11 @@
+benvenuto al wiki di docker-js!
+questo progetto è stato fondato nel 2016.
+è stato fondato da dj-tech , adesso diremmo le categorie
+* sviluppatori
+* linea di comando
+* os
+* website
+auguriamo a tutti che gli piacca docker-js
+
+ 
+ 
